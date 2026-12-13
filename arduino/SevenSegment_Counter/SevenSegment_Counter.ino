@@ -13,7 +13,7 @@ const byte DIGIT_PATTERNS[10] = {
   0b1111011
 };
 
-const unsigned long DIGIT_DELAY_MS = 1000;
+const unsigned long DIGIT_DELAY_MS = 500;
 
 void showDigit(byte digit) {
   for (byte i = 0; i < 7; i++) {

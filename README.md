@@ -2,7 +2,7 @@
 
 Lab work for the **Internet of Things (IOT)** course (CSE0612405), Department of CSE, Uttara University.
 
-An Arduino Uno drives a common cathode seven segment display in Proteus. The program shows the digits 0 to 9, one per second, and then starts again from 0.
+An Arduino Uno drives a common cathode seven segment display in Proteus. The program shows the digits 0 to 9, changing every 500 ms (half a second), and then starts again from 0.
 
 ![Circuit in Proteus](screenshots/circuit.jpg)
 
