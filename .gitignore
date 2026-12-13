@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+build/
+*.elf
+*.map
+*.eep
+*.with_bootloader.hex
+*.with_bootloader.bin
+
+Project Backups/
+*.pdsbak
+*.DSN.bak
+*.workspace
+*.pdsprj.*.workspace
+Last Loaded *.pdsbak
+
+*.iso
+*.zip
+.vscode/
+.idea/
